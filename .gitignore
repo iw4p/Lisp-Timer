@@ -1,0 +1,8 @@
+;; Common Lisp compilation and temporary files
+*.fasl
+*.bak
+*.log
+*.lisp~
+*.asd~
+# Compiled files specific to implementations (e.g., SBCL, CCL)
+fasl/
